@@ -31,7 +31,7 @@ It uses modern test automation tools to validate login and registration function
 
 ### 2. Clone the repository
 ```bash
-git clone <repo-url>
+git clone <https://github.com/subhramsahoo-7/ParabankNew.git>
 cd ParabankNew
 
 3. Restore dependencies
