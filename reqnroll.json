@@ -1,0 +1,11 @@
+{
+  "plugins": [
+    {
+      "name": "Reqnroll.Allure",
+      "type": "Runtime"
+    }
+  ],
+  "allure": {
+    "directory": "../../allure-results"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "specFlow": {
+    "trace": {
+      "traceSuccessfulSteps": true,
+      "traceTimings": true
+    },
+    "stepAssemblies": [],
+    "plugins": [
+      {
+        "name": "Allure.SpecFlow",
+        "type": "Runtime"
+      }
+    ]
+  }
+}
